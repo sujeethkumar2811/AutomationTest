@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-20T17:31:09 IST" name="Surefire suite" finished-at="2025-08-20T17:31:18 IST" duration-ms="8941">
+    <groups>
+    </groups>
+    <test started-at="2025-08-20T17:31:09 IST" name="Surefire test" finished-at="2025-08-20T17:31:18 IST" duration-ms="8941">
+      <class name="TestNG.BaseTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:TestNG.BaseTest@5562c41e]" started-at="2025-08-20T17:31:03 IST" name="setup" finished-at="2025-08-20T17:31:09 IST" duration-ms="5989" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:TestNG.BaseTest@5562c41e]" started-at="2025-08-20T17:31:18 IST" name="teardown" finished-at="2025-08-20T17:31:18 IST" duration-ms="304" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- TestNG.BaseTest -->
+      <class name="TestNG.TestNG">
+        <test-method is-config="true" signature="setup()[pri:0, instance:TestNG.TestNG@618425b5]" started-at="2025-08-20T17:31:09 IST" name="setup" finished-at="2025-08-20T17:31:10 IST" duration-ms="955" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="openapp()[pri:1, instance:TestNG.TestNG@618425b5]" started-at="2025-08-20T17:31:10 IST" name="openapp" finished-at="2025-08-20T17:31:13 IST" duration-ms="3154" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openapp -->
+        <test-method signature="login()[pri:2, instance:TestNG.TestNG@618425b5]" started-at="2025-08-20T17:31:13 IST" name="login" finished-at="2025-08-20T17:31:14 IST" duration-ms="906" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="logout()[pri:3, instance:TestNG.TestNG@618425b5]" started-at="2025-08-20T17:31:14 IST" name="logout" finished-at="2025-08-20T17:31:17 IST" duration-ms="3549" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="closebroswer()[pri:0, instance:TestNG.TestNG@618425b5]" started-at="2025-08-20T17:31:17 IST" name="closebroswer" finished-at="2025-08-20T17:31:18 IST" duration-ms="315" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closebroswer -->
+      </class> <!-- TestNG.TestNG -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
